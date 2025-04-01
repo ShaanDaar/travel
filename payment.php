@@ -198,7 +198,8 @@ if(!isset($_SESSION["username"]))
 				<form action="generateTicket.php" method="POST">
 				
 					<div class="col-sm-12 bookingButton text-center">
-						<input type="submit" class="paymentButton" value="Pay Now">
+						<input type="submit" class="paymentButton" value="Generate Receipt">
+						
 					</div>
 					
 					<input type="hidden" name="totalPassengersHidden" value="<?php echo $totalPassengers; ?>">
@@ -229,7 +230,7 @@ if(!isset($_SESSION["username"]))
 					<?php } ?>
 					
 				</form>
-				
+				<form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_QDry4UkSE4Yn0t" async> </script> </form>
 				<!-- hotels -->
 				
 				<?php elseif($mode=="hotel"): ?>
@@ -237,14 +238,15 @@ if(!isset($_SESSION["username"]))
 				<form action="generateReceipt.php" method="POST">
 				
 					<div class="col-sm-12 bookingButton text-center">
-						<input type="submit" class="paymentButton" value="Pay Now">
+						<input type="submit" class="paymentButton" value="Generate Receipt">
+						
 					</div>
 					
 					<input type="hidden" name="hotelIDHidden" value="<?php echo $hotelID; ?>">
 					<input type="hidden" name="fareHidden" value="<?php echo $fare; ?>">
 					
 				</form>
-				
+				<form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_QDry4UkSE4Yn0t" async> </script> </form>
 				<!--trains--->
 				<?php elseif($mode=="train"): ?>
 				
@@ -257,7 +259,8 @@ if(!isset($_SESSION["username"]))
 						<input type="hidden" name="dateHidden" value="<?php echo $date; ?>">
 						<input type="hidden" name="dayHidden" value="<?php echo $day; ?>">
 						<input type="hidden" name="classHidden" value="<?php echo $class; ?>">
-						<input type="submit" class="paymentButton" value="Pay Now">
+						<input type="submit" class="paymentButton" value="Generate Receipt">
+						
 					</div>
 					
 					<input type="hidden" name="totalPassengersHidden" value="<?php echo $totalPassengers; ?>">
@@ -276,6 +279,7 @@ if(!isset($_SESSION["username"]))
 					<input type="hidden" name="trainIDHidden" value="<?php echo $trainID; ?>">
 					
 				</form>
+				<form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_QDry4UkSE4Yn0t" async> </script> </form>
 				
 				<?php endif; ?>
 				

@@ -141,7 +141,7 @@ $result = $conn->query($sql);
 echo "
 <center>
 <table class='table table-striped table-bordered table-hover py-5' style='width:200%; border: 4px solid black; text:white; text-align: center;'>
-<tr class='text-centre text-white'style='font-size:20px; background:black'>
+<tr class='text-centre text-white'style='font-size:20px; background:white'>
 <th>Booking ID</th>
 <th>Username</th>
 <th>Date</th>

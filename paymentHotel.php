@@ -147,7 +147,7 @@ if(!isset($_SESSION["username"]))
 					
 				</div>
 				
-				<form action="generateTicket.php" method="POST">
+				<form action="generateReceipt.php" method="POST">
 				
 					<div class="col-sm-12 bookingButton text-center">
 						<input type="submit" class="paymentButton" value="Pay Now">
