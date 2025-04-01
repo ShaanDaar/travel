@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Mar 31, 2025 at 07:02 PM
+-- Generation Time: Apr 01, 2025 at 03:21 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -43,105 +43,6 @@ CREATE TABLE `flightbookings` (
 --
 
 INSERT INTO `flightbookings` (`bookingID`, `username`, `date`, `cancelled`, `origin`, `destination`, `passengers`, `type`) VALUES
-(2, 'apple', 'mango', 'orange', '', '', 0, ''),
-(3, '', 'Friday 29th of September 2017 at 12:00:59 AM', '', '', '', 0, ''),
-(4, '', 'Friday 29th of September 2017 at 12:01:21 AM', '', '', '', 0, ''),
-(5, '', 'Friday 29th of September 2017 at 12:02:11 AM', 'no', '', '', 0, ''),
-(6, '', 'Friday 29th of September 2017 at 12:03:37 AM', 'no', '', '', 0, ''),
-(7, '', 'Friday 29th of September 2017 at 12:04:13 AM', 'no', '', '', 0, ''),
-(8, '', 'Friday 29th of September 2017 at 12:05:59 AM', 'no', '', '', 0, ''),
-(9, '', 'Friday 29th of September 2017 at 12:06:37 AM', 'no', '', '', 0, ''),
-(10, '', 'Friday 29th of September 2017 at 12:08:51 AM', 'no', '', '', 0, ''),
-(11, '', 'Friday 29th of September 2017 at 12:09:33 AM', 'no', '', '', 0, ''),
-(12, '', 'Friday 29th of September 2017 at 12:10:00 AM', 'no', '', '', 0, ''),
-(13, '', 'Friday 29th of September 2017 at 12:11:14 AM', 'no', '', '', 0, ''),
-(14, '', 'Friday 29th of September 2017 at 05:29:44 PM', 'no', '', '', 0, ''),
-(15, '', 'Friday 29th of September 2017 at 05:31:25 PM', 'no', '', '', 0, ''),
-(16, '', 'Friday 29th of September 2017 at 05:33:05 PM', 'no', '', '', 0, ''),
-(17, 'joydeepguwahati', 'Saturday 30th of September 2017 at 05:14:35 PM', 'no', '', '', 0, ''),
-(18, 'joydeepguwahati', 'Saturday 30th of September 2017 at 05:44:14 PM', 'no', '', '', 0, ''),
-(24, '', 'Saturday 30th of September 2017 at 08:17:33 PM', 'no', '', '', 0, ''),
-(25, '', 'Saturday 30th of September 2017 at 10:07:15 PM', 'no', '', '', 0, ''),
-(31, 'joydeep', '04-10-2017', 'yes', 'Guwahati', 'Kolkata', 0, 'OneWayFlight'),
-(32, 'joydeep', '04-10-2017', 'yes', 'Guwahati', 'Kolkata', 0, 'OneWayFlight'),
-(33, 'joydeep', '04-10-2017', 'yes', 'Guwahati', 'Kolkata', 4, 'ReturnTripFlight'),
-(34, 'joydeep', '05-10-2017', 'yes', 'Kolkata', 'Guwahati', 4, 'OneWayFlight'),
-(35, 'joydeep', '07-10-2017', 'yes', 'Guwahati', 'Kolkata', 4, 'OneWayFlight'),
-(36, 'joydeep', '10-10-2017', 'yes', 'Guwahati', 'Kolkata', 4, 'ReturnTripFlight'),
-(37, 'joydeep', '14-10-2017', 'yes', '', '', 0, 'hotel'),
-(38, 'joydeep', '15-10-2017', 'yes', '', '', 0, 'hotel'),
-(39, 'joydeep', '15-10-2017', 'yes', '', '', 0, 'hotel'),
-(40, 'joydeep', '15-10-2017', 'yes', '', '', 0, 'hotel'),
-(41, 'joydeep', '15-10-2017', 'yes', '', '', 0, 'hotel'),
-(42, 'joydeep', '15-10-2017', 'yes', '', '', 0, ''),
-(43, 'joydeep', '15-10-2017', 'yes', '', '', 0, ''),
-(44, 'joydeep', '15-10-2017', 'yes', '', '', 0, ''),
-(45, 'joydeep', '15-10-2017', 'yes', '', '', 0, ''),
-(46, 'joydeep', '15-10-2017', 'yes', '', '', 0, ''),
-(47, 'joydeep', '15-10-2017', 'yes', '', '', 0, ''),
-(48, 'joydeep', '15-10-2017', 'yes', '', '', 0, ''),
-(49, 'joydeep', '15-10-2017', 'yes', '', '', 0, ''),
-(50, 'joydeep', '15-10-2017', 'yes', '', '', 0, ''),
-(51, 'joydeep', '15-10-2017', 'yes', '', '', 0, ''),
-(52, 'joydeep', '15-10-2017', 'yes', '', '', 0, ''),
-(53, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(54, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(55, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(56, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(57, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(58, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(59, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(60, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(61, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(62, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(63, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(64, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(65, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(66, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(67, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(68, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(69, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(70, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(71, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(72, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(73, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(74, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(75, 'joydeep', '16-10-2017', 'yes', '', '', 0, ''),
-(76, 'joydeep', '16-10-2017', 'yes', 'Guwahati', 'Kolkata', 4, 'OneWayFlight'),
-(77, 'joydeep', '17-10-2017', 'yes', 'Guwahati', 'Kolkata', 3, 'ReturnTripFlight'),
-(78, 'joydeep', '26-10-2017', 'yes', 'Guwahati', 'Kolkata', 4, 'ReturnTripFlight'),
-(79, 'joydeep', '30-10-2017', 'no', 'Guwahati', 'Kolkata', 4, 'OneWayFlight'),
-(80, 'joydeep', '02-11-2017', 'yes', 'Bhopal', 'Jaipur', 4, 'OneWayFlight'),
-(81, 'joydeep', '03-11-2017', 'no', 'Guwahati', 'Bengaluru', 7, 'OneWayFlight'),
-(82, 'joydeep', '05-11-2017', 'yes', 'Guwahati', 'Pune', 3, 'ReturnTripFlight'),
-(83, 'joydeep', '05-11-2017', 'yes', 'Guwahati', 'Pune', 3, 'ReturnTripFlight'),
-(84, 'joydeep', '05-11-2017', 'no', 'Guwahati', 'Pune', 3, 'ReturnTripFlight'),
-(85, 'joydeep', '06-11-2017', 'no', 'Guwahati', 'Pune', 3, 'ReturnTripFlight'),
-(86, 'joydeep', '07-11-2017', 'no', 'Guwahati', 'Pune', 3, 'ReturnTripFlight'),
-(87, 'joydeep', '07-11-2017', 'yes', 'Guwahati', 'Pune', 3, 'ReturnTripFlight'),
-(88, 'joydeep', '07-11-2017', 'no', 'Guwahati', 'Pune', 3, 'ReturnTripFlight'),
-(89, 'joydeep', '07-11-2017', 'yes', '', '', 0, ''),
-(90, 'joydeep', '17-12-2017', 'no', 'Guwahati', 'Pune', 4, 'ReturnTripFlight'),
-(91, 'joydeep', '18-12-2017', 'no', 'New Delhi', 'Hyderabad', 12, 'OneWayFlight'),
-(92, 'joydeep', '18-12-2017', 'no', 'Guwahati', 'New Delhi', 1, 'OneWayFlight'),
-(93, 'joydeep', '18-12-2017', 'no', 'Kolkata', 'Bengaluru', 2, 'OneWayFlight'),
-(94, 'joydeep', '18-12-2017', 'no', 'Guwahati', 'Pune', 2, 'ReturnTripFlight'),
-(95, 'joydeep', '30-03-2018', 'no', '<br />\r\n<b>Notice</b>:  Undefined variable: origin', '<br />\r\n<b>Notice</b>:  Undefined variable: destin', 5, 'bus'),
-(96, 'joydeep', '30-03-2018', 'no', '<br />\r\n<b>Notice</b>:  Undefined variable: origin', '<br />\r\n<b>Notice</b>:  Undefined variable: destin', 5, 'bus'),
-(97, 'joydeep', '30-03-2018', 'no', '<br />\r\n<b>Notice</b>:  Undefined variable: origin', '<br />\r\n<b>Notice</b>:  Undefined variable: destin', 5, 'bus'),
-(98, 'joydeep', '30-03-2018', 'no', '<br />\r\n<b>Notice</b>:  Undefined variable: origin', '<br />\r\n<b>Notice</b>:  Undefined variable: destin', 5, 'bus'),
-(99, 'joydeep', '30-03-2018', 'no', '<br />\r\n<b>Notice</b>:  Undefined variable: origin', '<br />\r\n<b>Notice</b>:  Undefined variable: destin', 5, 'bus'),
-(100, 'joydeep', '30-03-2018', 'no', '<br />\r\n<b>Notice</b>:  Undefined variable: origin', '<br />\r\n<b>Notice</b>:  Undefined variable: destin', 5, 'bus'),
-(101, 'joydeep', '30-03-2018', 'no', '<br />\r\n<b>Notice</b>:  Undefined variable: origin', '<br />\r\n<b>Notice</b>:  Undefined variable: destin', 5, 'bus'),
-(102, 'joydeep', '30-03-2018', 'no', '<br />\r\n<b>Notice</b>:  Undefined variable: origin', '<br />\r\n<b>Notice</b>:  Undefined variable: destin', 5, 'bus'),
-(103, 'joydeep', '30-03-2018', 'no', '<br />\r\n<b>Notice</b>:  Undefined variable: origin', '<br />\r\n<b>Notice</b>:  Undefined variable: destin', 5, 'bus'),
-(104, 'joydeep', '30-03-2018', 'no', '<br />\r\n<b>Notice</b>:  Undefined variable: origin', '<br />\r\n<b>Notice</b>:  Undefined variable: destin', 5, 'bus'),
-(105, 'joydeep', '30-03-2018', 'no', '<br />\r\n<b>Notice</b>:  Undefined variable: origin', '<br />\r\n<b>Notice</b>:  Undefined variable: destin', 5, 'bus'),
-(106, 'joydeep', '30-03-2018', 'no', '<br />\r\n<b>Notice</b>:  Undefined variable: origin', '<br />\r\n<b>Notice</b>:  Undefined variable: destin', 5, 'bus'),
-(107, 'joydeep', '30-03-2018', 'no', '<br />\r\n<b>Notice</b>:  Undefined variable: origin', '<br />\r\n<b>Notice</b>:  Undefined variable: destin', 5, 'bus'),
-(108, 'joydeep', '30-03-2018', 'no', '<br />\r\n<b>Notice</b>:  Undefined variable: origin', '<br />\r\n<b>Notice</b>:  Undefined variable: destin', 5, 'bus'),
-(109, 'joydeep', '30-03-2018', 'no', '<br />\r\n<b>Notice</b>:  Undefined variable: origin', '<br />\r\n<b>Notice</b>:  Undefined variable: destin', 5, 'bus'),
-(110, 'joydeep', '30-03-2018', 'no', '<br />\r\n<b>Notice</b>:  Undefined variable: origin', '<br />\r\n<b>Notice</b>:  Undefined variable: destin', 5, 'bus'),
 (111, 'ShaanDaar', '31-03-2025', 'yes', 'New Delhi', 'Mumbai', 1, 'OneWayFlight'),
 (112, 'ShaanDaar', '31-03-2025', 'no', 'New Delhi', 'Mumbai', 1, 'OneWayFlight'),
 (113, 'ShaanDaar', '31-03-2025', 'no', 'New Delhi', 'Mumbai', 1, 'OneWayFlight'),
@@ -1748,49 +1649,11 @@ CREATE TABLE `hotelbookings` (
 --
 
 INSERT INTO `hotelbookings` (`bookingID`, `hotelName`, `date`, `username`, `cancelled`) VALUES
-(3, 'Vivanta By Taj Dwarka', '17-10-2017', 'joydeep', 'yes'),
-(4, 'Vivanta By Taj Dwarka', '17-10-2017', 'joydeep', 'yes'),
-(5, 'Vivanta By Taj Dwarka', '17-10-2017', 'joydeep', 'yes'),
-(6, 'Vivanta By Taj Dwarka', '17-10-2017', 'joydeep', 'yes'),
-(7, 'Vivanta By Taj Dwarka', '17-10-2017', 'joydeep', 'yes'),
-(8, 'Vivanta By Taj Dwarka', '17-10-2017', 'joydeep', 'yes'),
-(9, 'Vivanta By Taj Dwarka', '17-10-2017', 'joydeep', 'yes'),
-(10, 'Vivanta By Taj Dwarka', '17-10-2017', 'joydeep', 'yes'),
-(11, 'Vivanta By Taj Dwarka', '17-10-2017', 'joydeep', 'yes'),
-(12, 'Vivanta By Taj Dwarka', '17-10-2017', 'joydeep', 'yes'),
-(13, 'Vivanta By Taj Dwarka', '17-10-2017', 'joydeep', 'yes'),
-(14, 'Vivanta By Taj Dwarka', '17-10-2017', 'joydeep', 'yes'),
-(15, 'Vivanta By Taj, Locality, Guwahati', '17-10-2017', 'joydeep', 'yes'),
-(16, 'Vivanta By Taj Dwarka, Locality, Guwahati', '17-10-2017', 'joydeep', 'yes'),
-(17, 'Vivanta By Taj Dwarka, Locality, Guwahati', '17-10-2017', 'joydeep', 'yes'),
-(18, 'Vivanta By Taj Dwarka, Locality, Guwahati', '17-10-2017', 'joydeep', 'yes'),
-(19, 'Vivanta By Taj Dwarka, Locality, Guwahati', '17-10-2017', 'joydeep', 'yes'),
-(20, 'Vivanta By Taj Dwarka, Locality, Guwahati', '17-10-2017', 'joydeep', 'yes'),
-(21, 'Vivanta By Taj Dwarka, Locality, Guwahati', '17-10-2017', 'joydeep', 'yes'),
-(22, 'Vivanta By Taj Dwarka, Locality, Guwahati', '17-10-2017', 'joydeep', 'yes'),
-(23, 'Vivanta By Taj, Locality, Guwahati', '17-10-2017', 'joydeep', 'yes'),
-(24, 'Fortune Select JP Cosmos, Cunningham Crescent Road', '25-10-2017', 'holika', 'yes'),
-(27, ', , ', '26-10-2017', 'joydeep', 'yes'),
-(28, 'Hotel Siroy Lily, Paltan Bazaar, Guwahati', '30-10-2017', 'joydeep', 'yes'),
-(29, 'Hotel Siroy Lily, Paltan Bazaar, Guwahati', '30-10-2017', 'joydeep', 'yes'),
-(30, 'Vivanta By Taj, Khanapara, Guwahati', '30-10-2017', 'joydeep', 'yes'),
-(31, 'Hotel Siroy Lily, Paltan Bazaar, Guwahati', '31-10-2017', 'joydeep', 'yes'),
-(32, 'Hotel Royal Plaza, Connaught Place, New Delhi', '05-11-2017', 'joydeep', 'yes'),
-(33, 'Hyatt Pune, Kalyani Nagar, Pune', '05-11-2017', 'joydeep', 'no'),
-(34, 'Hotel Le Roi, Paharganj, New Delhi', '05-11-2017', 'joydeep', 'no'),
-(35, 'Sun-N-Sand, Juhu, Mumbai', '05-11-2017', 'joydeep', 'no'),
-(36, 'FabHotel Di Oriell, Koramangla, Bangalore', '05-11-2017', 'joydeep', 'no'),
-(37, 'Regenta Orkos Kolkata, Topsia, Kolkata', '05-11-2017', 'joydeep', 'no'),
-(38, 'Hotel Royal Plaza, Connaught Place, New Delhi', '06-11-2017', 'joydeep', 'no'),
-(39, 'Hotel Niharika, AJC Bose Road, Kolkata', '07-11-2017', 'joydeep', 'no'),
-(40, 'Gold Finch Hotel, Andheri (East), Mumbai', '07-11-2017', 'joydeep', 'no'),
-(41, 'Hotel Crest Inn, Ballygunge, Kolkata', '07-11-2017', 'joydeep', 'no'),
-(42, 'Holiday Inn, Mumbai International Airport, Mumbai', '18-12-2017', 'joydeep', 'no'),
-(43, 'Urbanpod Hotel, Andheri (East), Mumbai', '18-12-2017', 'joydeep', 'no'),
 (44, 'Hotel Mulberry, Sarat Bose Road, Kolkata', '31-03-2025', 'ShaanDaar', 'no'),
 (45, 'Lemon Tree Premiere, Ulsoor Lake, Bangalore', '31-03-2025', 'ShaanDaar', 'no'),
 (46, 'Lemon Tree Premiere, Ulsoor Lake, Bangalore', '31-03-2025', 'ShaanDaar', 'no'),
-(47, 'Cafe Cherrapunje, SohrS Road, Shillong', '31-03-2025', 'ShaanDaar', 'no');
+(47, 'Cafe Cherrapunje, SohrS Road, Shillong', '31-03-2025', 'ShaanDaar', 'no'),
+(48, 'Ramada Encore, Dolmur 1st Stage, Bangalore', '31-03-2025', 'ShaanDaar', 'no');
 
 -- --------------------------------------------------------
 
@@ -1948,18 +1811,6 @@ CREATE TABLE `trainbookings` (
 --
 
 INSERT INTO `trainbookings` (`bookingID`, `username`, `date`, `cancelled`, `origin`, `destination`, `passengers`) VALUES
-(1, 'joydeep', '05-04-2018', 'yes', 'Guwahati', 'Howrah', 4),
-(2, 'joydeep', '05-04-2018', 'no', 'Guwahati', 'Howrah', 4),
-(3, 'joydeep', '05-04-2018', 'no', 'Guwahati', 'Howrah', 4),
-(4, 'joydeep', '05-04-2018', 'no', 'Guwahati', 'Howrah', 4),
-(5, 'joydeep', '05-04-2018', 'no', 'Guwahati', 'Howrah', 4),
-(6, 'joydeep', '06-04-2018', 'no', 'Guwahati', 'Howrah', 4),
-(7, 'joydeep', '06-04-2018', 'no', 'Guwahati', 'Howrah', 4),
-(8, 'joydeep', '06-04-2018', 'no', 'Guwahati', 'Howrah', 4),
-(9, 'joydeep', '06-04-2018', 'yes', 'Guwahati', 'Howrah', 4),
-(10, 'joydeep', '06-04-2018', 'no', 'Guwahati', 'Howrah', 4),
-(11, 'joydeep', '06-04-2018', 'no', 'Guwahati', 'Howrah', 4),
-(12, 'joydeep', '06-04-2018', 'yes', 'Guwahati', 'Howrah', 4),
 (13, 'ShaanDaar', '31-03-2025', 'no', 'New Delhi', 'Guwahati', 1),
 (14, 'ShaanDaar', '31-03-2025', 'no', 'New Delhi', 'Guwahati', 1),
 (15, 'ShaanDaar', '31-03-2025', 'no', 'New Delhi', 'Guwahati', 1),
@@ -1969,7 +1820,8 @@ INSERT INTO `trainbookings` (`bookingID`, `username`, `date`, `cancelled`, `orig
 (19, 'ShaanDaar', '31-03-2025', 'no', 'New Delhi', 'Guwahati', 1),
 (20, 'ShaanDaar', '31-03-2025', 'no', 'New Delhi', 'Guwahati', 1),
 (21, 'ShaanDaar', '31-03-2025', 'no', 'New Delhi', 'Guwahati', 1),
-(22, 'ShaanDaar', '31-03-2025', 'no', 'New Delhi', 'Guwahati', 1);
+(22, 'ShaanDaar', '31-03-2025', 'no', 'New Delhi', 'Guwahati', 1),
+(23, 'ShaanDaar', '31-03-2025', 'no', 'Guwahati', 'Dimapur', 2);
 
 -- --------------------------------------------------------
 
@@ -2024,7 +1876,7 @@ INSERT INTO `trains` (`trainNo`, `region`, `returnTrainNo`, `trainName`, `origin
 (15611, 'NFR', 15612, 'Guwahati-Silchar EXPRESS', 'Guwahati', 'Silchar', 'GHY', 'SCL', '17:30', '5:55', '6', '2', '12h 25m', '2AC,3AC,SL', 0, 10, 4, 5, 0, 0, '2000', '1500', '1100', '600', '0', '0', 'Mo,Tu,Sa', 0),
 (15612, 'NFR', 15611, 'Guwahati-Silchar EXPRESS', 'Silchar', 'Guwahati', 'GHY', 'HWH', '19:20', '7:45', '2', '6', '12h 25m', '2AC,3AC,SL', 0, 2, 2, 10, 0, 0, '2000', '1500', '1200', '500', '0', '0', 'Su,We,Fr', 0),
 (15909, 'NFR', 15910, 'AVADH ASSAM EXPRESS', 'Dimapur', 'Guwahati', 'DMV', 'GHY', '16:10', '21:40', '2', '9', '4h 40m', 'SL,2AC,3AC', 0, 2, 2, 18, 0, 0, '3800', '2500', '1500', '700', '0', '0', 'Mo,Tu,We,Th,Fr,Sa,Su', 0),
-(15910, 'NFR', 15909, 'AVADH ASSAM EXPRESS', 'Guwahati', 'Dimapur', 'GHY', 'DMV', '03:20', '08:55', '2', '1', '5h 35m', '2AC,3AC,SL', 0, 2, 5, 120, 0, 0, '4000', '2800', '1500', '700', '0', '0', 'Mo,Tu,We,Th,Fr,Sa,Su', 0),
+(15910, 'NFR', 15909, 'AVADH ASSAM EXPRESS', 'Guwahati', 'Dimapur', 'GHY', 'DMV', '03:20', '08:55', '2', '1', '5h 35m', '2AC,3AC,SL', 0, 2, 3, 120, 0, 0, '4000', '2800', '1500', '700', '0', '0', 'Mo,Tu,We,Th,Fr,Sa,Su', 2),
 (15960, 'NFR', 15959, 'KAMRUP EXPRESS', 'Dimapur', 'Guwahati', 'DMV', 'GHY', '01:50', '7:30', '2', '9', '5h 40m', '2AC,3AC,SL', 0, 15, 5, 10, 0, 1, '3000', '2000', '1400', '1000', '0', '500', 'Mo,Tu,We,Th,Fr,Sa,Su', 0),
 (22502, 'ER', 22503, 'NTSK SBC EXPRESS', 'Guwahati', 'Howrah', 'GHY', 'HWH', '05:25', '00:45', '2', '9', '19h 20m', '2AC,3AC,SL', 0, 24, 5, 120, 0, 0, '3500', '2800', '1600', '900', '0', '0', 'Sa', 0),
 (25910, 'NFR', 25911, 'NTSK JIVACCH LINK', 'Guwahati', 'Dimapur', 'GHY', 'DMV', '03:20', '08:55', '2', '1', '5h 35m', '3AC,SL', 0, 0, 5, 4, 0, 0, '0', '0', '1400', '500', '0', '0', 'Mo,Tu,We,Th,Fr,Sa,Su', 0);
@@ -2054,12 +1906,8 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`UserID`, `FullName`, `EMail`, `Phone`, `Username`, `Password`, `AddressLine1`, `AddressLine2`, `City`, `State`, `Date`) VALUES
-(3, 'Joydeep', 'a@a.l', '888877', 'joydeepdevnath', '$2a$08$OQE8pU0zwvnXnH3p.GdNi.SJ35fojL.01xuzC8nBw87Mcy8I.ZvA2', 'apple', 'apple', 'apple', 'apple', 'Saturday 30th of September 2017 at 12:10:57 AM'),
-(4, 'Joydeep', 'a@a.d', '', 'joydeepguwahati', '$2a$08$QsajBgY35..UrCFX2XRycOaNLsWKqgq6tRJ.NQEeP/XOdkCTrT/dW', '', '', '', '', 'Saturday 30th of September 2017 at 04:44:50 PM'),
-(13, 'Rajdeep Dev Nath', 'devnathrajdeep13@outlook.com', '', 'RajdeepDevNath', '$2a$08$EJdC0tCxWl0NYYgm0P0Jveg0dzjRBf/f1vM.yyoM5MV87SIfd44C6', '26, Lokenath path', 'Lalganesh', 'Guwahati', 'Assam', 'Sunday 1st of October 2017 at 07:38:43 PM'),
-(15, 'Joydeep Dev Nath', 'joydeep@gmail.com', '+918011496543', 'joydeep', '$2a$08$9tNybQVjI4FCse4FzBGtY.VSXzSL6V7icIvbOhIeaJ8mnkdjLg6DC', 'Lalganesh', 'Lokhra Road', 'Guwahati', 'Assam', 'Monday 2nd of October 2017 at 12:33:35 AM'),
-(16, 'holika', 'holika@kar.ki', '00000', 'holika', '$2a$08$E47nQqO7IyzVAXgzgUsn8uycjjUQFMNqg4xnQccJJdD5QIqOnBsIe', 'a', 'b', 'shillong', 'mg', 'Wednesday 25th of October 2017 at 09:50:46 AM'),
-(18, 'kartik sharma', 'kash9283@gmail.com', '9810109671', 'ShaanDaar', '$2a$08$BCD82nrpqCtKPDmtNdnYQuSk9Id/HvqyHsFiCE5Q.Pe0S8Z/bDMxi', '704, tower 5', 'sector 168', 'Noida', 'Uttar Pradesh', 'Monday 31st of March 2025 at 06:26:20 PM');
+(18, 'kartik sharma', 'kash9283@gmail.com', '9810109671', 'ShaanDaar', '$2a$08$BCD82nrpqCtKPDmtNdnYQuSk9Id/HvqyHsFiCE5Q.Pe0S8Z/bDMxi', '704, tower 5', 'sector 168', 'Noida', 'Uttar Pradesh', 'Monday 31st of March 2025 at 06:26:20 PM'),
+(19, 'Kartik Sharma', 'kash9284@gmail.com', '9412421311', 'Kash', '$2a$08$K.AIWDq6pV8Cu3YKfQq14u6NEKR84rc9Fl/05Bmp6nDsHtLOf.xfS', 'Lal Darwaza', 'sector 168', 'Mathura', 'Uttar Pradesh', 'Tuesday 1st of April 2025 at 06:41:52 PM');
 
 --
 -- Indexes for dumped tables
@@ -2121,19 +1969,19 @@ ALTER TABLE `flightbookings`
 -- AUTO_INCREMENT for table `hotelbookings`
 --
 ALTER TABLE `hotelbookings`
-  MODIFY `bookingID` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=48;
+  MODIFY `bookingID` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=49;
 
 --
 -- AUTO_INCREMENT for table `trainbookings`
 --
 ALTER TABLE `trainbookings`
-  MODIFY `bookingID` int(5) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=23;
+  MODIFY `bookingID` int(5) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=24;
 
 --
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `UserID` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=19;
+  MODIFY `UserID` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=20;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
