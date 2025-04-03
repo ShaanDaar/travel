@@ -269,11 +269,11 @@ if(!isset($_SESSION["username"]))
 						</div>
 							
 						<div class="footerText">
-							CUSAT,Cochin <br> Kerala, India
+					      SRM IST,NCR <br> U.P., India
 						</div>
 				
 						<div class="footerText">
-							E-mail: queries@tourism_management.com
+							E-mail: kash9283@gmail.com
 						</div>
 						
 					</div>
@@ -313,7 +313,7 @@ if(!isset($_SESSION["username"]))
 					<div class="col-sm-12">
 					<div class="copyrightContainer">
 						<div class="copyright">
-						Copyright &copy; 2021 Alisha Anand
+						Copyright &copy; 2025 kartik sharma
 						</div>
 					</div>
 					</div>

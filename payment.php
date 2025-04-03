@@ -230,7 +230,7 @@ if(!isset($_SESSION["username"]))
 					<?php } ?>
 					
 				</form>
-				<form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_QDry4UkSE4Yn0t" async> </script> </form>
+				<form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_QDsaTsAEOSZIQA" async> </script> </form>
 				<!-- hotels -->
 				
 				<?php elseif($mode=="hotel"): ?>
@@ -246,7 +246,7 @@ if(!isset($_SESSION["username"]))
 					<input type="hidden" name="fareHidden" value="<?php echo $fare; ?>">
 					
 				</form>
-				<form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_QDry4UkSE4Yn0t" async> </script> </form>
+				<form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_QDsaTsAEOSZIQA" async> </script> </form>
 				<!--trains--->
 				<?php elseif($mode=="train"): ?>
 				
@@ -279,7 +279,7 @@ if(!isset($_SESSION["username"]))
 					<input type="hidden" name="trainIDHidden" value="<?php echo $trainID; ?>">
 					
 				</form>
-				<form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_QDry4UkSE4Yn0t" async> </script> </form>
+				<form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_QDsaTsAEOSZIQA" async> </script> </form>
 				
 				<?php endif; ?>
 				
